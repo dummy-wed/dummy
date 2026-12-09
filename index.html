@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Ayaan & Fathima – Nikah Invitation</title>
+<meta name="claude:search" content="Animated vertical Kerala Muslim wedding invitation reel, about 20 seconds. An emerald glitter cover clears, velvet curtains part on a spotlit mihrab arch with crescent moon, then script names, date, time and venue appear in gold. Similar to the viral curtain-reveal invitation videos. Loops; tap to replay.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root{--em:#7a0010;--em2:#d1001f;--iv:#fff4f0;--gold:#f6dcd3;--gold2:#ffe9e2;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#080001}
+body{display:flex;align-items:center;justify-content:center;overflow:hidden;font-family:'Cormorant Garamond',Georgia,serif;color:var(--iv)}
+#stage{position:relative;height:min(100dvh,calc(100vw*16/9));aspect-ratio:9/16;container-type:size;overflow:hidden;cursor:pointer;background:radial-gradient(90% 60% at 50% 45%,#4a060c,#0b0102 75%)}
+.abs{position:absolute;inset:0}
+#spot{clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);background:linear-gradient(180deg,rgba(255,225,215,.55),rgba(255,200,190,.05) 85%);opacity:0;transition:opacity 2s 1.6s;animation:fl 4s ease-in-out infinite}
+.open #spot{opacity:1}
+@keyframes fl{50%{filter:brightness(.75)}}
+#floor{position:absolute;left:-10%;right:-10%;bottom:-6cqw;height:30cqw;border-radius:50%;background:radial-gradient(closest-side,rgba(255,200,190,.6),transparent);opacity:0;transition:opacity 2s 2s}
+.open #floor{opacity:1}
+#arch{position:absolute;left:50%;bottom:1%;width:46cqw;transform:translateX(-50%);opacity:0;transition:opacity 2.5s 1.8s;filter:drop-shadow(0 0 3cqw rgba(255,190,180,.6))}
+.open #arch{opacity:.85}
+.cv{position:absolute;top:0;bottom:0;width:51%;transition:transform 2.6s cubic-bezier(.6,0,.25,1);background:repeating-linear-gradient(90deg,#4a0006 0,#d2001c 5%,#6a0009 10%,#260003 14%);box-shadow:0 0 6cqw rgba(0,0,0,.8)}
+.cv::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(255,110,110,.2),transparent 25%,transparent 70%,rgba(0,0,0,.5))}
+.cv.l{left:0}.cv.r{right:0}
+.open .l{transform:translateX(-102%)}.open .r{transform:translateX(102%)}
+#pel{position:absolute;top:0;left:0;right:0;height:9cqw;background:linear-gradient(#021a12,#06402f);border-bottom:.7cqw solid var(--gold);z-index:4;box-shadow:0 1cqw 4cqw #000}
+#gl{z-index:5;width:100%;height:100%}
+.frame{position:absolute;inset:3.2cqw;border:.5cqw solid var(--gold);box-shadow:inset 0 0 0 1.4cqw transparent,inset 0 0 0 1.7cqw rgba(217,180,90,.55);pointer-events:none;z-index:9}
+.sc{position:absolute;inset:9cqw 0 0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 12cqw;opacity:0;transition:opacity .9s;z-index:6}
+.sc.on{opacity:1}
+#scr{position:absolute;inset:0;z-index:6;overflow-y:auto;overflow-x:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;visibility:hidden;pointer-events:none}#scr::-webkit-scrollbar{display:none}.scrl #scr{visibility:visible;pointer-events:auto}#sp{height:150cqw}#sb{height:30cqw}#scr .sc{position:relative;inset:auto;height:100cqw}.open.dim #arch{opacity:.2}#scr .sc{opacity:1;transition:none}#scr .r,#scr .nm{opacity:1;transform:none;filter:none;transition:none;letter-spacing:.2cqw}
+.r{opacity:0;transform:translateY(3cqw);filter:blur(1.2cqw);transition:opacity 1.2s var(--d,0s),transform 1.2s var(--d,0s),filter 1.2s var(--d,0s)}
+.on .r{opacity:1;transform:none;filter:none}
+.gold{background:linear-gradient(100deg,#ffffff,#ffd9d2 50%,#ffffff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ar{font-family:'Aref Ruqaa','Amiri',serif;direction:rtl}
+.s{font-family:'Great Vibes','Snell Roundhand',cursive;font-weight:400}
+.it{font-style:italic;font-size:4.6cqw;line-height:1.5;color:var(--gold2)}
+.sm{font-size:4cqw;letter-spacing:.35cqw;line-height:1.55}
+.rule{width:34cqw;height:.4cqw;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:3cqw 0}
+.cres{width:14cqw;fill:var(--gold2);filter:drop-shadow(0 0 2cqw rgba(255,190,180,.8))}
+.nm{font-size:17cqw;line-height:1.05;letter-spacing:2cqw;transition:letter-spacing 2.2s var(--d,0s),opacity 1.4s var(--d,0s),filter 1.4s var(--d,0s),transform 1.4s var(--d,0s)}
+.on .nm{letter-spacing:.2cqw}
+.fam{font-size:4.2cqw;line-height:1.55;margin-top:3cqw}
+.fam b{display:block;font-weight:600;color:var(--gold2);font-size:5.2cqw}
+.dt{font-size:8.6cqw;font-weight:600;letter-spacing:.4cqw;line-height:1.2}
+.dt small{display:block;font-size:4.4cqw;font-weight:400;letter-spacing:.5cqw;color:var(--gold2)}
+.ven{font-size:5.4cqw;font-weight:600;color:var(--gold2)}
+.ven span{display:block;font-size:4.1cqw;font-weight:400;color:var(--iv);line-height:1.5;margin-top:.8cqw}
+#bar{position:absolute;left:3.7cqw;right:3.7cqw;bottom:1.2cqw;height:.5cqw;background:rgba(217,180,90,.2);z-index:10}
+#bar b{display:block;height:100%;width:0;background:var(--gold)}
+</style></head><body>
+<div id="stage" role="img" aria-label="Animated Nikah invitation for Ayaan Rahman and Fathima Nazeera, 25 December 2026, 11:00 AM, Al Noor Auditorium, Kannur">
+<div class="abs" id="spot"></div><div id="floor"></div>
+<svg id="arch" viewBox="0 0 200 300" aria-hidden="true"><g stroke="#ffd9d0" stroke-width="1"><circle cx="70" cy="95" r="11" fill="#14040a"/><path d="M52 120Q70 112 88 120L92 215L86 285H74V225H66V285H54L48 215Z" fill="#14040a"/><circle cx="128" cy="100" r="10" fill="#ffe9e2"/><path d="M119 118Q128 112 137 118L135 158Q190 215 200 290H96Q108 215 121 158Z" fill="#ffe9e2" fill-opacity=".85"/></g></svg>
+<div class="cv l"></div><div class="cv r"></div>
+
+
+<section class="sc" data-s="0" data-e="3.3">
+<p class="it r" style="--d:.2s;font-size:5cqw">An invitation is hiding<br>under the glitter</p>
+<p class="s gold r" style="--d:.9s;font-size:12cqw;margin-top:4cqw">Blow on the glitter</p>
+</section>
+
+<section class="sc" data-s="4.2" data-e="7">
+<svg class="cres r" viewBox="0 0 100 100"><path d="M62 8A42 42 0 1 0 92 70A34 34 0 1 1 62 8Z"/><path d="M80 22l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg>
+<p class="ar gold r" style="--d:.4s;font-size:9.2cqw;line-height:1.7;margin-top:6cqw">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
+<p class="it r" style="--d:.9s">Bismillahir Rahmanir Raheem</p>
+<div class="rule r" style="--d:1.2s"></div>
+<p class="it r" style="--d:1.4s;color:var(--iv)">With the blessings of Almighty Allah</p>
+</section>
+
+<section class="sc" data-s="7" data-e="10.6">
+<p class="sm r">Together with their families</p>
+<h1 class="nm s gold r" style="--d:.6s;margin-top:3cqw">Ayaan Rahman</h1>
+<p class="s r" style="--d:1.4s;font-size:9cqw;color:var(--gold2)">&amp;</p>
+<h1 class="nm s gold r" style="--d:1.7s">Fathima Nazeera</h1>
+<p class="it r" style="--d:2.4s;font-size:4.3cqw;margin-top:3cqw">cordially invite you to celebrate<br>their wedding ceremony</p>
+</section>
+
+<div id="scr"><div id="sp"></div><section class="sc sx">
+<p class="it r">With the love of their parents</p>
+<div class="rule r" style="--d:.3s"></div>
+<p class="fam r" style="--d:.5s"><span class="it" style="font-size:3.8cqw">Son of</span><b>Abdul Rahman &amp; Safiya Rahman</b></p>
+<p class="fam r" style="--d:1.1s"><span class="it" style="font-size:3.8cqw">Daughter of</span><b>Muhammed Basheer &amp; Khadeeja Basheer</b></p>
+</section>
+
+<section class="sc sx">
+<p class="ar gold r" style="font-size:6.5cqw">عقد النكاح</p>
+<h2 class="s gold r" style="--d:.3s;font-size:12.5cqw;line-height:1.1">Nikah Ceremony</h2>
+<div class="rule r" style="--d:.6s"></div>
+<p class="dt r" style="--d:.8s"><small>Date</small>25 December 2026</p>
+<p class="dt r" style="--d:1.3s;margin-top:3cqw"><small>Time</small>11:00 AM</p>
+<p class="ven r" style="--d:1.9s;margin-top:4.5cqw">Venue<span>Al Noor Auditorium<br>Kottali Road, Puthiyatheru,<br>Kannur, Kerala – 670011</span></p>
+</section>
+
+<section class="sc sx">
+<svg class="cres r" viewBox="0 0 100 100"><path d="M62 8A42 42 0 1 0 92 70A34 34 0 1 1 62 8Z"/><path d="M80 22l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg>
+<p class="it r" style="--d:.4s;font-size:5.2cqw;margin-top:5cqw">Your presence and blessings<br>will make this occasion<br>more memorable</p>
+<div class="rule r" style="--d:.9s"></div>
+<p class="s gold r" style="--d:1.1s;font-size:12cqw">Ayaan &amp; Fathima</p>
+</section>
+<div id="sb"></div></div><canvas class="abs" id="gl"></canvas>
+<div id="bar"><b></b></div>
+</div>
+<script>
+(function(){
+var pos=0,usr=0,scr=document.getElementById('scr'),sx=[].slice.call(document.querySelectorAll('.sx')),st=document.getElementById('stage'),cv=document.getElementById('gl'),x=cv.getContext('2d'),sc=[].slice.call(document.querySelectorAll('.sc')),bar=document.querySelector('#bar b'),T=20.8,t0=performance.now(),W,H,P=[],D=[];
+function size(){var r=st.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,2);W=cv.width=r.width*d;H=cv.height=r.height*d;P=[];D=[];
+for(var i=0;i<1100;i++)P.push({x:Math.random()*W,y:Math.random()*H,r:(Math.random()*1.6+.5)*d,p:Math.random()*6.3,g:Math.random()<.45,v:Math.random()*2+1.2,w:Math.random()*1.5+.2});
+for(i=0;i<45;i++)D.push({x:Math.random(),y:Math.random(),r:(Math.random()*1.8+.6)*d,s:Math.random()*.03+.01,p:Math.random()*6.3})}
+size();addEventListener('resize',size);
+function draw(t){x.globalCompositeOperation='source-over';x.clearRect(0,0,W,H);
+if(t<4.8){var b=Math.max(0,Math.min(1,(t-2.1)/1.2));x.globalAlpha=1-b;x.fillStyle='#8a0012';x.fillRect(0,0,W,H);x.globalAlpha=1;
+for(var i=0;i<P.length;i++){var q=P[i],a=.35+.65*Math.abs(Math.sin(t*3+q.p));var u=Math.max(0,t-2.1-(q.x/W)*.9),px=q.x+u*u*q.v*W*.3,py=q.y-u*u*q.w*H*.18+Math.sin(u*5+q.p)*u*10,ra=q.r*(1+(u>0?2.5*Math.sin(Math.min(u,1)*3.14):0));if(u>0)a=Math.max(0,1-u/1.7)*(.55+.45*Math.sin(t*30+q.p));x.fillStyle=q.g?'rgba(255,235,230,'+a+')':'rgba(255,60,75,'+a*.85+')';x.beginPath();x.arc(px,py,ra,0,6.3);x.fill();if(u>0&&q.g&&a>.1){x.fillRect(px-ra*4,py-.5,ra*8,1);x.fillRect(px-.5,py-ra*4,1,ra*8)}}
+var R=0;
+if(R>0){var g=x.createRadialGradient(W/2,H*.5,R*.6,W/2,H*.5,R);g.addColorStop(0,'#000');g.addColorStop(1,'rgba(0,0,0,0)');x.globalCompositeOperation='destination-out';x.fillStyle=g;x.fillRect(0,0,W,H)}}
+x.globalCompositeOperation='lighter';
+if(t>3.4){var f=Math.min(1,(t-3.4)/1.5);for(i=0;i<D.length;i++){q=D[i];var yy=((q.y-t*q.s)%1+1)%1;x.fillStyle='rgba(255,220,215,'+f*(.25+.6*Math.abs(Math.sin(t*2+q.p)))+')';x.beginPath();x.arc(q.x*W,yy*H,q.r,0,6.3);x.fill()}}}
+function tick(n){var t=Math.min((n-t0)/1000,10.7);
+sc.forEach(function(s){if(s.classList.contains('sx'))return;var on=t>=+s.dataset.s&&t<+s.dataset.e;if(on!==s.classList.contains('on'))s.classList.toggle('on',on)});
+st.classList.toggle('scrl',t>=10.6);if(t>=10.6&&!usr){pos+=st.clientWidth*.004;scr.scrollTop=pos}st.classList.toggle('dim',t>=10.6);st.classList.toggle('open',t>=3.2);bar.style.width=(t/T*100)+'%';draw(t);requestAnimationFrame(tick)}
+st.addEventListener('dblclick',function(){t0=performance.now();pos=0;usr=0;scr.scrollTop=0});['wheel','touchstart','pointerdown','keydown'].forEach(function(e){scr.addEventListener(e,function(){usr=1},{passive:true})});
+requestAnimationFrame(tick);
+})();
+</script></body></html>
